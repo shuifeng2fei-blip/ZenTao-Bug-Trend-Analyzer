@@ -1,0 +1,5 @@
+{
+  "name": "ZenTao Bug Trend Analyzer",
+  "description": "A high-end data visualization tool for ZenTao bug exports, providing cumulative trend analysis, filtering by module and creator, and exporting self-contained HTML reports.",
+  "requestFramePermissions": []
+}
